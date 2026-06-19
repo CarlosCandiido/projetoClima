@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesquisa de Clima</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-[url('./assets/ceuazul.jpg')] flex justify-center items-center h-screen bg-cover">
+    <main class="bg-blue-950/70 p-10 rounded-2xl">
+
+        <!-- Todo o form está dentro da section pois quando eu recarregar o resultado, ele vai substituir tudo que está dentro da section pelo o resultado -->
+        <section id="resultado">
+
+        <h1 class="text-white text-3xl font-semibold">Pesquisa de Clima</h1>
+        <form class="flex flex-col items-end" onsubmit="fetchWeather(event)">
+            <input id="cidade" name="cidade" type="text" aria-label="Cidade" placeholder="Digite uma cidade"
+                class="w-full placeholder:text-green-400 bg-gray-700 rounded-md p-1.5 my-5 text-green-400 focus:outline-blue-800">
+            <button type="submit"
+                class="bg-blue-700 px-6 py-1.5 rounded-3xl text-white cursor-pointer">Pesquisar</button>
+        </form>
+
+        </section>
+    </main>
+    <script src="Clima.js"></script>
+</body>
+
+</html>
